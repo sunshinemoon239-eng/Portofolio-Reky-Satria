@@ -1,0 +1,1062 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reky Satria Erlangga — Social Media Strategist &amp; Creative Producer</title>
+  <meta name="description" content="Portofolio dan profil profesional Reky Satria Erlangga — Lulusan Manajemen Produksi Media Universitas Padjadjaran, Social Media Specialist, dan Digital Marketer berbasis di Bandung." />
+
+  <!-- Google Fonts: Plus Jakarta Sans & Instrument Serif -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'sans-serif'],
+            serif: ['"Instrument Serif"', 'serif'],
+          },
+          colors: {
+            alabaster: '#FAFAFA',
+            charcoal: '#111827',
+            slatebody: '#4B5563',
+            navyaccent: '#1E3A8A',
+            navylight: '#EFF6FF',
+          },
+          boxShadow: {
+            'editorial': '0 20px 40px -15px rgba(17, 24, 39, 0.05)',
+            'card-hover': '0 25px 50px -12px rgba(30, 58, 138, 0.12)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FAFAFA;
+      color: #111827;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* Subtle grain overlay for editorial warmth */
+    .bg-grain {
+      background-image: radial-gradient(rgba(17, 24, 39, 0.03) 1px, transparent 0);
+      background-size: 24px 24px;
+    }
+
+    /* Smooth reveal animation */
+    .reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 0.75s cubic-bezier(0.16, 1, 0.3, 1), transform 0.75s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .reveal.active {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #FAFAFA;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #CBD5E1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94A3B8;
+    }
+
+    /* Tab transition */
+    .exp-card {
+      transition: all 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    /* Portrait & Visual Framing Helpers */
+    .portrait-frame {
+      background: linear-gradient(160deg, #FFFFFF 0%, #EEF2FF 100%);
+    }
+
+    .poster-glow {
+      box-shadow: 0 24px 48px -12px rgba(2, 132, 199, 0.28), 0 0 0 1px rgba(255, 255, 255, 0.14);
+    }
+  </style>
+</head>
+<body class="bg-alabaster text-charcoal antialiased selection:bg-navyaccent selection:text-white">
+
+  <!-- Sticky Glassmorphism Navigation Bar -->
+  <header id="navbar" class="fixed top-0 inset-x-0 z-50 transition-all duration-300 bg-alabaster/80 backdrop-blur-md border-b border-gray-200/70">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 h-16 sm:h-20 flex items-center justify-between">
+      <!-- Brand Monogram / Name -->
+      <a href="#" class="group flex items-center gap-2.5 focus:outline-none">
+        <span class="w-9 h-9 rounded-xl bg-charcoal text-white flex items-center justify-center font-serif text-xl tracking-wide group-hover:bg-navyaccent transition-colors duration-300">
+          R.
+        </span>
+        <div class="flex flex-col">
+          <span class="font-semibold text-sm sm:text-base tracking-tight text-charcoal leading-none">Reky Satria</span>
+          <span class="text-[11px] text-slatebody tracking-wider uppercase mt-0.5">Erlangga</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-slatebody">
+        <a href="#tentang" class="hover:text-navyaccent transition-colors py-1">Tentang</a>
+        <a href="#pengalaman" class="hover:text-navyaccent transition-colors py-1">Pengalaman</a>
+        <a href="#proyek" class="hover:text-navyaccent transition-colors py-1">Proyek Unggulan</a>
+        <a href="#keahlian" class="hover:text-navyaccent transition-colors py-1">Keahlian</a>
+      </nav>
+
+      <!-- Desktop CTA & Mobile Toggle -->
+      <div class="flex items-center gap-3">
+        <a href="#kontak" class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-charcoal text-white text-xs sm:text-sm font-medium hover:bg-navyaccent transition-all duration-300 shadow-sm">
+          <span>Hubungi Saya</span>
+          <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button id="mobile-menu-btn" aria-label="Buka Menu" class="md:hidden p-2.5 rounded-xl border border-gray-200 bg-white text-charcoal hover:bg-gray-50 transition-colors">
+          <i data-lucide="menu" id="menu-icon-open" class="w-5 h-5"></i>
+          <i data-lucide="x" id="menu-icon-close" class="w-5 h-5 hidden"></i>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Dropdown Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-lg border-b border-gray-200 px-5 pt-3 pb-6 shadow-lg">
+      <div class="flex flex-col space-y-2 text-base font-medium text-charcoal">
+        <a href="#tentang" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-gray-100 transition-colors">Tentang &amp; Pendidikan</a>
+        <a href="#pengalaman" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-gray-100 transition-colors">Pengalaman Kerja</a>
+        <a href="#proyek" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-gray-100 transition-colors">Proyek Unggulan</a>
+        <a href="#keahlian" class="mobile-link px-3 py-2.5 rounded-xl hover:bg-gray-100 transition-colors">Keahlian &amp; Bahasa</a>
+        <div class="pt-2">
+          <a href="#kontak" class="mobile-link w-full flex items-center justify-center gap-2 px-4 py-3 rounded-xl bg-navyaccent text-white font-medium">
+            <span>Mulai Kolaborasi</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main class="pt-20 sm:pt-24">
+
+    <!-- HERO SECTION -->
+      <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 sm:py-20 lg:py-24 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center mb-14 sm:mb-16">
+          <div class="lg:col-span-8">
+            <!-- Status Badge -->
+            <div class="reveal inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-white border border-gray-200/90 shadow-sm mb-6 sm:mb-8">
+              <span class="relative flex h-2.5 w-2.5">
+                <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
+              </span>
+              <span class="text-xs sm:text-sm font-medium text-charcoal">Tersedia untuk Peluang &amp; Kolaborasi Strategis</span>
+              <span class="hidden sm:inline text-gray-300">|</span>
+              <span class="hidden sm:inline-flex items-center gap-1 text-xs text-slatebody">
+                <i data-lucide="map-pin" class="w-3.5 h-3.5 text-navyaccent"></i> Bandung, Indonesia
+              </span>
+            </div>
+
+            <!-- Editorial Headline -->
+            <h1 class="reveal font-serif text-4xl sm:text-6xl lg:text-[64px] text-charcoal leading-[1.08] tracking-tight mb-6">
+              Merancang Strategi <span class="italic text-navyaccent">Komunikasi Merek</span> &amp; Produksi Konten yang Berdampak.
+            </h1>
+
+            <!-- Subtitle & Professional Intro -->
+            <p class="reveal text-base sm:text-lg lg:text-xl text-slatebody leading-relaxed max-w-3xl mb-8 sm:mb-10 font-normal">
+              Halo, saya <strong class="font-semibold text-charcoal">Reky Satria Erlangga</strong> — Lulusan Manajemen Produksi Media Universitas Padjadjaran yang menggabungkan ketajaman strategi pemasaran, pengelolaan media sosial, dan eksekusi produksi kreatif lintas industri untuk mendorong pertumbuhan bisnis.
+            </p>
+
+            <!-- Primary & Secondary CTAs -->
+            <div class="reveal flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
+              <a href="https://wa.me/6282318601212?text=Halo%20Reky,%20saya%20tertarik%20untuk%20berdiskusi%20mengenai%20peluang%20kerja%20sama." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-navyaccent text-white font-medium text-sm sm:text-base hover:bg-blue-950 transition-all duration-300 shadow-md hover:shadow-lg">
+                <i data-lucide="message-circle" class="w-4 h-4"></i>
+                <span>Diskusi via WhatsApp</span>
+              </a>
+
+              <a href="mailto:reky21001@mail.unpad.ac.id" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-white text-charcoal border border-gray-300 font-medium text-sm sm:text-base hover:border-charcoal hover:bg-gray-50 transition-all duration-300">
+                <i data-lucide="mail" class="w-4 h-4 text-slatebody"></i>
+                <span>reky21001@mail.unpad.ac.id</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Portrait Photo Card -->
+          <div class="lg:col-span-4 reveal flex justify-center lg:justify-end">
+            <div class="relative w-64 sm:w-72 lg:w-80">
+              <div class="absolute -inset-3 rounded-3xl bg-gradient-to-tr from-navyaccent/15 via-slate-200/50 to-transparent blur-lg"></div>
+              <div class="relative rounded-3xl bg-white p-2.5 border border-gray-200/90 shadow-editorial">
+                <div class="aspect-[3/4] w-full overflow-hidden rounded-2xl bg-slate-100">
+                  <img
+                    src="IMG_1760_2.JPG"
+                    alt="Potret Profesional Reky Satria Erlangga"
+                    onerror="this.onerror=null;this.src='https://placehold.co/600x800/1E3A8A/FFFFFF?text=Reky+Satria';"
+                    class="w-full h-full object-cover object-top"
+                  />
+                </div>
+                <div class="pt-3 pb-1 px-2 flex items-center justify-between">
+                  <div>
+                    <p class="text-xs font-bold text-charcoal">Reky Satria Erlangga</p>
+                    <p class="text-[11px] text-slatebody">Social Media &amp; Creative Strategist</p>
+                  </div>
+                  <span class="w-7 h-7 rounded-lg bg-navylight text-navyaccent flex items-center justify-center">
+                    <i data-lucide="verified" class="w-4 h-4"></i>
+                  </span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Quick Impact Stats Cards -->
+        <div class="reveal grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+          <div class="bg-white rounded-2xl p-6 border border-gray-200/80 shadow-editorial flex flex-col justify-between hover:border-navyaccent/30 transition-colors">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slatebody">Rekam Jejak</span>
+              <span class="w-8 h-8 rounded-lg bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="briefcase" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div>
+              <div class="font-serif text-3xl sm:text-4xl text-charcoal">3+ Tahun</div>
+              <p class="text-xs sm:text-sm text-slatebody mt-1">Pengalaman di Social Media Management, Marketing &amp; Produksi.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-gray-200/80 shadow-editorial flex flex-col justify-between hover:border-navyaccent/30 transition-colors">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slatebody">Eksposur Sektor</span>
+              <span class="w-8 h-8 rounded-lg bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="layers" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div>
+              <div class="font-serif text-3xl sm:text-4xl text-charcoal">3 Industri</div>
+              <p class="text-xs sm:text-sm text-slatebody mt-1">Lintas Creative Agency, Photobooth &amp; Manufaktur Konveksi.</p>
+            </div>
+          </div>
+
+          <div class="bg-white rounded-2xl p-6 border border-gray-200/80 shadow-editorial flex flex-col justify-between hover:border-navyaccent/30 transition-colors">
+            <div class="flex items-center justify-between mb-3">
+              <span class="text-xs font-semibold uppercase tracking-wider text-slatebody">Pengakuan Karya</span>
+              <span class="w-8 h-8 rounded-lg bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="award" class="w-4 h-4"></i>
+              </span>
+            </div>
+            <div>
+              <div class="font-serif text-3xl sm:text-4xl text-charcoal">5+ Seleksi &amp; Juara</div>
+              <p class="text-xs sm:text-sm text-slatebody mt-1">Festival film dokumenter nasional &amp; internasional.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT & EDUCATION (Asymmetric Editorial Layout) -->
+    <section id="tentang" class="py-16 sm:py-24 border-b border-gray-200/80">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-start">
+
+          <!-- Left Column: Section Label & Personal Values -->
+          <div class="lg:col-span-5 reveal">
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-navyaccent block mb-3">01 / Profil &amp; Latar Belakang</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-charcoal leading-tight mb-5">
+              Pendekatan Terstruktur, Kreatif, dan Berorientasi pada Solusi.
+            </h2>
+            <p class="text-sm sm:text-base text-slatebody leading-relaxed mb-6">
+              Berbasis di Bandung, Indonesia, saya membangun karier pada titik temu antara komunikasi strategis dan eksekusi kreatif lapangan.
+            </p>
+
+            <!-- Core Character Pills -->
+            <div class="grid grid-cols-2 gap-3">
+              <div class="p-3.5 rounded-xl bg-white border border-gray-200/80 flex items-center gap-2.5">
+                <i data-lucide="check-circle-2" class="w-4 h-4 text-navyaccent shrink-0"></i>
+                <span class="text-xs sm:text-sm font-medium text-charcoal">Disiplin &amp; Terukur</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-white border border-gray-200/80 flex items-center gap-2.5">
+                <i data-lucide="users" class="w-4 h-4 text-navyaccent shrink-0"></i>
+                <span class="text-xs sm:text-sm font-medium text-charcoal">Komunikatif</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-white border border-gray-200/80 flex items-center gap-2.5">
+                <i data-lucide="refresh-cw" class="w-4 h-4 text-navyaccent shrink-0"></i>
+                <span class="text-xs sm:text-sm font-medium text-charcoal">Adaptif Lintas Tim</span>
+              </div>
+              <div class="p-3.5 rounded-xl bg-white border border-gray-200/80 flex items-center gap-2.5">
+                <i data-lucide="lightbulb" class="w-4 h-4 text-navyaccent shrink-0"></i>
+                <span class="text-xs sm:text-sm font-medium text-charcoal">Solutif</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Detailed Summary & Education Card -->
+          <div class="lg:col-span-7 space-y-6 reveal">
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial">
+              <h3 class="text-xs font-semibold uppercase tracking-wider text-slatebody mb-3">Ringkasan Profesional</h3>
+              <p class="text-sm sm:text-base text-charcoal/90 leading-relaxed">
+                Lulusan Manajemen Produksi Media Universitas Padjadjaran dengan pengalaman profesional di bidang pemasaran, manajemen media sosial, dan produksi kreatif lintas industri (<em>creative agency</em>, <em>photobooth</em>, dan konveksi). Terbukti mampu merancang strategi komunikasi merek, mengelola produksi konten secara <em>end-to-end</em>, serta berkolaborasi lintas tim untuk meningkatkan <em>brand awareness</em> dan mendukung pertumbuhan bisnis. Dikenal sebagai pribadi yang disiplin, komunikatif, adaptif, dan berorientasi pada solusi.
+              </p>
+            </div>
+
+            <!-- Education Card -->
+            <div class="bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial relative overflow-hidden">
+              <div class="absolute top-0 right-0 w-24 h-24 bg-navylight rounded-bl-full opacity-70 pointer-events-none"></div>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-4">
+                <span class="inline-flex items-center gap-1.5 text-xs font-semibold uppercase tracking-wider text-navyaccent">
+                  <i data-lucide="graduation-cap" class="w-4 h-4"></i> Pendidikan Tinggi
+                </span>
+                <span class="inline-block px-3 py-1 rounded-full bg-gray-100 text-xs font-semibold text-charcoal w-fit">
+                  2021 – 2025
+                </span>
+              </div>
+              <div class="flex items-center gap-4">
+                <div class="w-14 h-14 sm:w-16 sm:h-16 rounded-2xl bg-black p-1.5 border border-gray-200 flex items-center justify-center shrink-0 shadow-sm overflow-hidden">
+                  <img
+                    src="logo-unpad1.jpg"
+                    alt="Logo Universitas Padjadjaran"
+                    onerror="this.onerror=null;this.src='https://placehold.co/120x120/111827/FACC15?text=UNPAD';"
+                    class="w-full h-full object-contain"
+                  />
+                </div>
+                <div>
+                  <h3 class="text-lg sm:text-xl font-bold text-charcoal">Universitas Padjadjaran</h3>
+                  <p class="text-sm sm:text-base font-medium text-slatebody mt-0.5">
+                    Manajemen Produksi Media — Fakultas Ilmu Komunikasi
+                  </p>
+                </div>
+              </div>
+              <p class="text-xs sm:text-sm text-slatebody mt-4 pt-3.5 border-t border-gray-100">
+                Mempelajari perencanaan produksi media, manajemen konten kreatif, strategi komunikasi massa, dan tata kelola proyek media dari pra-produksi hingga distribusi.
+              </p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK EXPERIENCE WITH INTERACTIVE INDUSTRY FILTER -->
+    <section id="pengalaman" class="py-16 sm:py-24 border-b border-gray-200/80">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <!-- Section Header & Filter Controls -->
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12 reveal">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-navyaccent block mb-3">02 / Pengalaman Kerja</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-charcoal leading-tight">
+              Jejak Karier Lintas Industri
+            </h2>
+          </div>
+
+          <!-- Interactive Industry Filter Tabs -->
+          <div class="flex flex-wrap gap-2" role="tablist" aria-label="Filter Industri Pengalaman Kerja">
+            <button type="button" data-filter="all" class="filter-btn active px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-charcoal text-white transition-all shadow-sm">
+              Semua Peran (3)
+            </button>
+            <button type="button" data-filter="agency" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white text-slatebody border border-gray-200 hover:border-charcoal hover:text-charcoal transition-all">
+              Creative Agency
+            </button>
+            <button type="button" data-filter="photobooth" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white text-slatebody border border-gray-200 hover:border-charcoal hover:text-charcoal transition-all">
+              Photobooth Brand
+            </button>
+            <button type="button" data-filter="konveksi" class="filter-btn px-4 py-2 rounded-xl text-xs sm:text-sm font-medium bg-white text-slatebody border border-gray-200 hover:border-charcoal hover:text-charcoal transition-all">
+              Konveksi &amp; Retail
+            </button>
+          </div>
+        </div>
+
+        <!-- Timeline Container -->
+        <div class="relative border-l-2 border-gray-200 ml-3 sm:ml-4 space-y-8 pl-6 sm:pl-10">
+
+          <!-- Experience 1: Morkhe Studio -->
+          <article class="exp-card reveal relative bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial hover:shadow-card-hover" data-category="agency">
+            <!-- Timeline Dot -->
+            <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-navyaccent ring-4 ring-alabaster"></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-5">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#c8f77c] border border-gray-200 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+                  <img
+                    src="sssssss.png"
+                    alt="Logo Morkhe Studio"
+                    onerror="this.onerror=null;this.src='https://placehold.co/100x100/C8F77C/111827?text=MS';"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                    <span class="px-2.5 py-0.5 rounded-md bg-navylight text-navyaccent text-xs font-semibold">Creative Agency</span>
+                    <span class="text-xs text-slatebody font-medium">• September 2024 – September 2026</span>
+                  </div>
+                  <h3 class="text-xl font-bold text-charcoal">Social Media Specialist</h3>
+                  <p class="text-sm sm:text-base font-semibold text-navyaccent">Morkhe Studio</p>
+                </div>
+              </div>
+            </div>
+
+            <ul class="space-y-3 text-sm sm:text-base text-slatebody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Merancang dan mengeksekusi strategi konten media sosial secara menyeluruh untuk beragam kebutuhan merek dan klien dengan menyelaraskan identitas serta tujuan komunikasi masing-masing brand.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Mengelola perencanaan editorial, produksi konten, dan distribusi harian guna menjaga konsistensi kehadiran merek di platform digital.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Berkolaborasi erat dengan tim kreatif dan tim marketing dalam mengembangkan konsep kampanye dan produksi konten yang mendorong pertumbuhan bisnis klien.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Experience 2: Morkhe Room -->
+          <article class="exp-card reveal relative bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial hover:shadow-card-hover" data-category="photobooth">
+            <!-- Timeline Dot -->
+            <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-charcoal ring-4 ring-alabaster"></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-5">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-[#3b44f6] border border-gray-200 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+                  <img
+                    src="aaaaa.png"
+                    alt="Logo Morkhe Room"
+                    onerror="this.onerror=null;this.src='https://placehold.co/100x100/3B44F6/C8F77C?text=MR';"
+                    class="w-full h-full object-cover"
+                  />
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                    <span class="px-2.5 py-0.5 rounded-md bg-gray-100 text-charcoal text-xs font-semibold">Photobooth &amp; Lifestyle</span>
+                    <span class="text-xs text-slatebody font-medium">• September 2024 – September 2026</span>
+                  </div>
+                  <h3 class="text-xl font-bold text-charcoal">Social Media Specialist</h3>
+                  <p class="text-sm sm:text-base font-semibold text-navyaccent">Morkhe Room</p>
+                </div>
+              </div>
+            </div>
+
+            <ul class="space-y-3 text-sm sm:text-base text-slatebody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Mengembangkan strategi konten dan mengelola kanal media sosial merek untuk meningkatkan visibilitas serta tingkat interaksi (<em>engagement</em>) audiens.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Melakukan perencanaan, pembuatan, hingga publikasi konten sesuai karakter merek guna memperkuat <em>positioning</em> di industri photobooth.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Memantau tren digital dan mengevaluasi performa media sosial secara berkala untuk mengoptimalkan relevansi konten terhadap target audiens.</span>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Experience 3: Udaya Konveksi -->
+          <article class="exp-card reveal relative bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial hover:shadow-card-hover" data-category="konveksi">
+            <!-- Timeline Dot -->
+            <span class="absolute -left-[33px] sm:-left-[49px] top-8 w-4 h-4 rounded-full bg-slate-400 ring-4 ring-alabaster"></span>
+
+            <div class="flex flex-col sm:flex-row sm:items-start justify-between gap-4 mb-5">
+              <div class="flex items-start gap-4">
+                <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl bg-black p-1.5 border border-gray-200 flex items-center justify-center shrink-0 overflow-hidden shadow-sm">
+                  <img
+                    src="logo kuning.jpg"
+                    alt="Logo Udaya Konveksi"
+                    onerror="this.onerror=null;this.src='https://placehold.co/100x100/111827/F59E0B?text=UDAYA';"
+                    class="w-full h-full object-contain"
+                  />
+                </div>
+                <div>
+                  <div class="flex flex-wrap items-center gap-2 mb-1.5">
+                    <span class="px-2.5 py-0.5 rounded-md bg-gray-100 text-charcoal text-xs font-semibold">Konveksi &amp; Apparel</span>
+                    <span class="text-xs text-slatebody font-medium">• Agustus 2023 – Agustus 2024</span>
+                  </div>
+                  <h3 class="text-xl font-bold text-charcoal">Marketing</h3>
+                  <p class="text-sm sm:text-base font-semibold text-navyaccent">Udaya Konveksi</p>
+                </div>
+              </div>
+            </div>
+
+            <ul class="space-y-3 text-sm sm:text-base text-slatebody leading-relaxed">
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Mengelola dan menjalankan inisiatif pemasaran serta aktivitas promosi untuk memperluas jangkauan pasar dan meningkatkan <em>brand awareness</em>.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Menganalisis kebutuhan dan karakteristik konsumen sebagai landasan dalam menyusun strategi pemasaran yang tepat sasaran.</span>
+              </li>
+              <li class="flex items-start gap-3">
+                <i data-lucide="arrow-right" class="w-4 h-4 text-navyaccent shrink-0 mt-1"></i>
+                <span>Berkolaborasi dengan tim internal dalam merencanakan serta mengeksekusi program promosi secara terstruktur dan efektif.</span>
+              </li>
+            </ul>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- FEATURED PROJECT & ACHIEVEMENTS ("OceAnthropogenic") -->
+    <section id="proyek" class="py-16 sm:py-24 border-b border-gray-200/80">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="reveal mb-10 sm:mb-12">
+          <span class="text-xs font-semibold uppercase tracking-[0.2em] text-navyaccent block mb-3">03 / Proyek &amp; Pencapaian Unggulan</span>
+          <h2 class="font-serif text-3xl sm:text-4xl text-charcoal leading-tight">
+            Karya Produksi &amp; Rekognisi Festival
+          </h2>
+        </div>
+
+        <!-- Cinematic Editorial Showcase Card -->
+        <div class="reveal rounded-3xl bg-charcoal text-white overflow-hidden shadow-2xl border border-gray-800 relative">
+          <!-- Subtle Deep Ocean Ambient Gradient -->
+          <div class="pointer-events-none absolute -top-24 -right-24 w-96 h-96 bg-blue-600/20 rounded-full blur-3xl"></div>
+          <div class="pointer-events-none absolute -bottom-24 left-10 w-80 h-80 bg-indigo-500/15 rounded-full blur-3xl"></div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-12">
+            <!-- Left Visual Poster-Style Editorial Block -->
+            <div class="lg:col-span-5 p-6 sm:p-8 lg:p-10 bg-gradient-to-br from-slate-900 via-[#0f1f3d] to-charcoal border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-between relative">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-blue-200 mb-5">
+                  <i data-lucide="film" class="w-3.5 h-3.5"></i>
+                  <span>Film Dokumenter • 2024 – 2025</span>
+                </div>
+
+                <!-- Poster Thumbnail with Fullscreen Preview Trigger -->
+                <button
+                  type="button"
+                  id="open-poster-modal"
+                  aria-label="Perbesar Poster Film Dokumenter OceAnthropogenic"
+                  class="group relative w-full overflow-hidden rounded-2xl border border-white/15 bg-slate-950 shadow-xl mb-5 text-left focus:outline-none focus:ring-2 focus:ring-blue-400"
+                >
+                  <div class="aspect-[3/4] w-full overflow-hidden">
+                    <img
+                      src="Film Poster OceAnthropogenic 2024 _2.jpg"
+                      alt="Poster Film Dokumenter OceAnthropogenic 2024"
+                      onerror="this.onerror=null;this.src='https://placehold.co/600x800/0F172A/38BDF8?text=OceAnthropogenic';"
+                      class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    />
+                  </div>
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent opacity-85 group-hover:opacity-95 transition-opacity"></div>
+                  <div class="absolute bottom-3 inset-x-3 flex items-center justify-between text-xs text-white">
+                    <span class="font-medium text-blue-200">Official Documentary Poster</span>
+                    <span class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-white/15 backdrop-blur-md font-medium">
+                      <i data-lucide="maximize-2" class="w-3.5 h-3.5"></i> Perbesar
+                    </span>
+                  </div>
+                </button>
+
+                <h3 class="font-serif text-3xl sm:text-4xl text-white tracking-tight leading-none mb-2">
+                  OceAnthropogenic
+                </h3>
+                <p class="text-sm sm:text-base font-medium text-blue-300">
+                  Peran: Production Runner
+                </p>
+              </div>
+
+              <!-- Highlight Trophy Box -->
+              <div class="mt-6 p-4 rounded-2xl bg-white/5 border border-white/10 backdrop-blur-sm">
+                <div class="flex items-center gap-3">
+                  <div class="w-11 h-11 rounded-xl bg-amber-400/20 border border-amber-300/30 text-amber-300 flex items-center justify-center shrink-0">
+                    <i data-lucide="trophy" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-amber-300/90 font-semibold block">Penghargaan Utama</span>
+                    <p class="text-sm sm:text-base font-bold text-white">Juara 1 Festival Komunikasi Ajisaka UGM (2024)</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Details & International Selections -->
+            <div class="lg:col-span-7 p-8 sm:p-10 lg:p-12 flex flex-col justify-between">
+              <div>
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/10 border border-white/15 text-xs font-medium text-sky-200 mb-4">
+                  <i data-lucide="film" class="w-3.5 h-3.5"></i>
+                  <span>Film Dokumenter • 2024 – 2025</span>
+                </div>
+
+                <h3 class="font-serif text-3xl sm:text-5xl text-white tracking-tight leading-none mb-2">
+                  OceAnthropogenic
+                </h3>
+                <p class="text-xs sm:text-sm italic text-sky-200/85 mb-6">
+                  “The Pillar of Life That’s on the Verge of Danger”
+                </p>
+
+                <!-- Highlight Trophy Banner -->
+                <div class="p-4 sm:p-5 rounded-2xl bg-amber-400/10 border border-amber-300/25 mb-6 flex items-center gap-3.5">
+                  <div class="w-10 h-10 rounded-xl bg-amber-400/20 text-amber-300 flex items-center justify-center shrink-0">
+                    <i data-lucide="award" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <span class="text-[11px] uppercase tracking-wider text-amber-300 font-semibold block">Juara Utama Nasional</span>
+                    <p class="text-sm sm:text-base font-bold text-white">Juara 1 Festival Komunikasi Ajisaka UGM (2024)</p>
+                  </div>
+                </div>
+
+                <h4 class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-2.5">Kontribusi Operasional</h4>
+                <p class="text-sm sm:text-base text-gray-200 leading-relaxed mb-8">
+                  Mengelola kebutuhan operasional lapangan serta memastikan kelancaran alur produksi melalui koordinasi aktif bersama seluruh tim selama proses pembuatan film dokumenter berlangsung.
+                </p>
+
+                <h4 class="text-xs font-semibold uppercase tracking-widest text-gray-400 mb-4">
+                  Official Selection — Festival Film Internasional
+                </h4>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5">
+                  <div class="p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                    <div class="flex items-center justify-between mb-1.5">
+                      <span class="text-xs font-semibold text-blue-300">Belgrade, Serbia</span>
+                      <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-gray-300">2024</span>
+                    </div>
+                    <p class="text-sm font-semibold text-white">International Underwater Film Festival Belgrade</p>
+                  </div>
+
+                  <div class="p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                    <div class="flex items-center justify-between mb-1.5">
+                      <span class="text-xs font-semibold text-blue-300">Sofia, Bulgaria</span>
+                      <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-gray-300">2024</span>
+                    </div>
+                    <p class="text-sm font-semibold text-white">Earlybird International Student Film Festival</p>
+                  </div>
+
+                  <div class="p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                    <div class="flex items-center justify-between mb-1.5">
+                      <span class="text-xs font-semibold text-blue-300">Global Network</span>
+                      <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-gray-300">2025</span>
+                    </div>
+                    <p class="text-sm font-semibold text-white">Lift-Off Global Network</p>
+                  </div>
+
+                  <div class="p-4 rounded-2xl bg-white/5 border border-white/10 hover:bg-white/10 transition-colors">
+                    <div class="flex items-center justify-between mb-1.5">
+                      <span class="text-xs font-semibold text-blue-300">International Fest</span>
+                      <span class="text-xs px-2 py-0.5 rounded bg-white/10 text-gray-300">2025</span>
+                    </div>
+                    <p class="text-sm font-semibold text-white">Big Blue Film Fest</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS & LANGUAGES SECTION -->
+    <section id="keahlian" class="py-16 sm:py-24 border-b border-gray-200/80">
+      <div class="max-w-6xl mx-auto px-5 sm:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12 reveal">
+          <div>
+            <span class="text-xs font-semibold uppercase tracking-[0.2em] text-navyaccent block mb-3">04 / Kompetensi &amp; Bahasa</span>
+            <h2 class="font-serif text-3xl sm:text-4xl text-charcoal leading-tight">
+              Keahlian Inti &amp; Kemampuan Bahasa
+            </h2>
+          </div>
+
+          <!-- Interactive Skill Category Switcher -->
+          <div class="flex flex-wrap gap-2">
+            <button type="button" data-skill="all" class="skill-tab-btn active px-3.5 py-1.5 rounded-lg text-xs font-medium bg-navyaccent text-white transition-all">
+              Semua Kategori
+            </button>
+            <button type="button" data-skill="marketing" class="skill-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-slatebody border border-gray-200 hover:border-navyaccent transition-all">
+              Marketing &amp; Strategi
+            </button>
+            <button type="button" data-skill="social" class="skill-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-slatebody border border-gray-200 hover:border-navyaccent transition-all">
+              Media Sosial &amp; Konten
+            </button>
+            <button type="button" data-skill="management" class="skill-tab-btn px-3.5 py-1.5 rounded-lg text-xs font-medium bg-white text-slatebody border border-gray-200 hover:border-navyaccent transition-all">
+              Manajemen &amp; Kolaborasi
+            </button>
+          </div>
+        </div>
+
+        <!-- Skill Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+          <!-- Category 1: Marketing & Strategi -->
+          <div class="skill-group reveal bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial" data-skill-cat="marketing">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="trending-up" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-charcoal">Marketing &amp; Strategi</h3>
+                <p class="text-xs text-slatebody">Perencanaan pertumbuhan merek &amp; pasar</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Digital Marketing</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Marketing Strategy</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Brand Development</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Creative Thinking</span>
+            </div>
+          </div>
+
+          <!-- Category 2: Media Sosial & Konten -->
+          <div class="skill-group reveal bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial" data-skill-cat="social">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="share-2" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-charcoal">Media Sosial &amp; Konten</h3>
+                <p class="text-xs text-slatebody">Eksekusi editorial &amp; pengelolaan kanal digital</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Social Media Management</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Content Strategy &amp; Planning</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Content Creation</span>
+            </div>
+          </div>
+
+          <!-- Category 3: Manajemen & Kolaborasi -->
+          <div class="skill-group reveal bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial" data-skill-cat="management">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="kanban" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-charcoal">Manajemen &amp; Kolaborasi</h3>
+                <p class="text-xs text-slatebody">Koordinasi tim lintas fungsi &amp; operasional</p>
+              </div>
+            </div>
+            <div class="flex flex-wrap gap-2.5">
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Project Management</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Communication &amp; Collaboration</span>
+              <span class="px-3.5 py-2 rounded-xl bg-alabaster border border-gray-200 text-xs sm:text-sm font-medium text-charcoal">Problem Solving</span>
+            </div>
+          </div>
+
+          <!-- Category 4: Bahasa -->
+          <div class="skill-group reveal bg-white rounded-2xl p-6 sm:p-8 border border-gray-200/80 shadow-editorial" data-skill-cat="language">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-xl bg-navylight text-navyaccent flex items-center justify-center">
+                <i data-lucide="languages" class="w-5 h-5"></i>
+              </div>
+              <div>
+                <h3 class="text-base sm:text-lg font-bold text-charcoal">Kemampuan Bahasa</h3>
+                <p class="text-xs text-slatebody">Komunikasi profesional &amp; penulisan</p>
+              </div>
+            </div>
+            <div class="space-y-3">
+              <div class="flex items-center justify-between p-3 rounded-xl bg-alabaster border border-gray-200">
+                <span class="text-sm font-semibold text-charcoal">Bahasa Indonesia</span>
+                <span class="px-2.5 py-0.5 rounded-md bg-navyaccent text-white text-xs font-medium">Native</span>
+              </div>
+              <div class="flex items-center justify-between p-3 rounded-xl bg-alabaster border border-gray-200">
+                <span class="text-sm font-semibold text-charcoal">Bahasa Inggris</span>
+                <span class="px-2.5 py-0.5 rounded-md bg-gray-200 text-charcoal text-xs font-medium">Basic</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CLOSING CONTACT / CTA SECTION -->
+    <section id="kontak" class="py-16 sm:py-24 bg-grain">
+      <div class="max-w-5xl mx-auto px-5 sm:px-8">
+        <div class="reveal bg-white rounded-3xl p-8 sm:p-12 lg:p-16 border border-gray-200/90 shadow-editorial text-center relative overflow-hidden">
+          <div class="pointer-events-none absolute inset-x-0 top-0 h-1.5 bg-gradient-to-r from-charcoal via-navyaccent to-charcoal"></div>
+
+          <span class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-navylight text-navyaccent text-xs font-semibold uppercase tracking-wider mb-5">
+            Mari Terhubung
+          </span>
+
+          <h2 class="font-serif text-3xl sm:text-5xl text-charcoal leading-tight max-w-2xl mx-auto mb-5">
+            Siap Membawa Strategi &amp; Kreativitas ke Tim Anda.
+          </h2>
+
+          <p class="text-sm sm:text-base text-slatebody max-w-xl mx-auto leading-relaxed mb-8 sm:mb-10">
+            Terbuka untuk diskusi seputar peran <em>Social Media Specialist</em>, <em>Digital Marketing</em>, <em>Content Strategist</em>, maupun peluang kolaborasi proyek kreatif.
+          </p>
+
+          <!-- Direct Action Buttons -->
+          <div class="flex flex-col sm:flex-row items-stretch sm:items-center justify-center gap-3.5 sm:gap-4 mb-8">
+            <a href="https://wa.me/6282318601212?text=Halo%20Reky%20Satria%20Erlangga,%20saya%20melihat%20portofolio%20Anda%20dan%20ingin%20berdiskusi%20lebih%20lanjut." target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-navyaccent text-white font-medium text-sm sm:text-base hover:bg-blue-950 transition-all shadow-md">
+              <i data-lucide="message-circle" class="w-4 h-4"></i>
+              <span>Chat WhatsApp (082318601212)</span>
+            </a>
+
+            <button type="button" id="copy-email-btn" class="inline-flex items-center justify-center gap-2.5 px-6 py-3.5 rounded-xl bg-alabaster text-charcoal border border-gray-300 font-medium text-sm sm:text-base hover:border-charcoal hover:bg-gray-100 transition-all">
+              <i data-lucide="copy" class="w-4 h-4 text-navyaccent"></i>
+              <span>Salin Alamat Email</span>
+            </button>
+          </div>
+
+          <!-- Contact Metadata Strip -->
+          <div class="pt-6 border-t border-gray-100 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs sm:text-sm text-slatebody">
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-navyaccent"></i> Bandung, Indonesia
+            </span>
+            <span class="inline-flex items-center gap-1.5">
+              <i data-lucide="phone" class="w-4 h-4 text-navyaccent"></i> 082318601212
+            </span>
+            <a href="mailto:reky21001@mail.unpad.ac.id" class="inline-flex items-center gap-1.5 hover:text-navyaccent transition-colors">
+              <i data-lucide="mail" class="w-4 h-4 text-navyaccent"></i> reky21001@mail.unpad.ac.id
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- CLEAN PROFESSIONAL FOOTER -->
+  <footer class="bg-white border-t border-gray-200/80 py-8 sm:py-10">
+    <div class="max-w-6xl mx-auto px-5 sm:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slatebody">
+      <div class="flex items-center gap-2.5">
+        <span class="w-7 h-7 rounded-lg bg-charcoal text-white flex items-center justify-center font-serif text-base">R.</span>
+        <span class="font-medium text-charcoal">Reky Satria Erlangga</span>
+        <span class="text-gray-300">•</span>
+        <span>Bandung, Indonesia</span>
+      </div>
+
+      <div class="flex items-center gap-6">
+        <a href="#tentang" class="hover:text-charcoal transition-colors">Tentang</a>
+        <a href="#pengalaman" class="hover:text-charcoal transition-colors">Pengalaman</a>
+        <a href="#proyek" class="hover:text-charcoal transition-colors">Proyek</a>
+        <a href="#kontak" class="hover:text-charcoal transition-colors">Kontak</a>
+      </div>
+
+      <p class="text-xs text-gray-400">
+        &copy; <span id="current-year"></span> Reky Satria Erlangga. All rights reserved.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Toast Notification for Copy-to-Clipboard -->
+  <div id="toast-notification" role="status" aria-live="polite" class="fixed bottom-6 right-6 z-50 transform translate-y-20 opacity-0 pointer-events-none transition-all duration-300 flex items-center gap-3 px-4 py-3 rounded-xl bg-charcoal text-white text-sm font-medium shadow-xl border border-gray-700">
+    <span class="w-6 h-6 rounded-full bg-emerald-500/20 text-emerald-400 flex items-center justify-center">
+      <i data-lucide="check" class="w-4 h-4"></i>
+    </span>
+    <span>Email <strong>reky21001@mail.unpad.ac.id</strong> berhasil disalin!</span>
+  </div>
+
+  <!-- Fullscreen Poster Lightbox Modal -->
+  <div id="poster-modal" role="dialog" aria-modal="true" aria-labelledby="poster-modal-title" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4 sm:p-6">
+    <div class="relative max-w-lg w-full bg-slate-900 rounded-3xl border border-white/15 p-3 sm:p-4 shadow-2xl">
+      <div class="flex items-center justify-between px-2 pb-3 text-white">
+        <div>
+          <h4 id="poster-modal-title" class="text-sm sm:text-base font-bold">OceAnthropogenic (2024)</h4>
+          <p class="text-xs text-blue-300">Production Runner — Abipraya Production</p>
+        </div>
+        <button type="button" id="close-poster-modal" aria-label="Tutup Pratinjau Poster" class="p-2 rounded-xl bg-white/10 hover:bg-white/20 text-white transition-colors">
+          <i data-lucide="x" class="w-5 h-5"></i>
+        </button>
+      </div>
+      <div class="max-h-[78vh] overflow-hidden rounded-2xl bg-black flex items-center justify-center">
+        <img
+          src="Film Poster OceAnthropogenic 2024 _2.jpg"
+          alt="Poster Resolusi Penuh Film Dokumenter OceAnthropogenic"
+          onerror="this.onerror=null;this.src='https://placehold.co/800x1100/0F172A/38BDF8?text=OceAnthropogenic';"
+          class="max-h-[78vh] w-auto object-contain"
+        />
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Scripts -->
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      // Initialize Lucide Icons
+      lucide.createIcons();
+
+      // Poster Modal Controls
+      const posterModal = document.getElementById('poster-modal');
+      const openPosterBtn = document.getElementById('open-poster-modal');
+      const closePosterBtn = document.getElementById('close-poster-modal');
+
+      function openPosterModal() {
+        posterModal.classList.remove('hidden');
+        posterModal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function closePosterModal() {
+        posterModal.classList.add('hidden');
+        posterModal.classList.remove('flex');
+        document.body.style.overflow = '';
+      }
+
+      if (openPosterBtn && closePosterBtn && posterModal) {
+        openPosterBtn.addEventListener('click', openPosterModal);
+        closePosterBtn.addEventListener('click', closePosterModal);
+        posterModal.addEventListener('click', (e) => {
+          if (e.target === posterModal) {
+            closePosterModal();
+          }
+        });
+        document.addEventListener('keydown', (e) => {
+          if (e.key === 'Escape' && !posterModal.classList.contains('hidden')) {
+            closePosterModal();
+          }
+        });
+      }
+
+      // Set Dynamic Year
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      // Mobile Navigation Toggle
+      const mobileBtn = document.getElementById('mobile-menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('menu-icon-open');
+      const iconClose = document.getElementById('menu-icon-close');
+      const mobileLinks = document.querySelectorAll('.mobile-link');
+
+      function toggleMenu() {
+        const isHidden = mobileMenu.classList.contains('hidden');
+        if (isHidden) {
+          mobileMenu.classList.remove('hidden');
+          iconOpen.classList.add('hidden');
+          iconClose.classList.remove('hidden');
+        } else {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        }
+      }
+
+      mobileBtn.addEventListener('click', toggleMenu);
+      mobileLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          if (!mobileMenu.classList.contains('hidden')) {
+            toggleMenu();
+          }
+        });
+      });
+
+      // Scroll Reveal Observer
+      const revealElements = document.querySelectorAll('.reveal');
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('active');
+            observer.unobserve(entry.target);
+          }
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -30px 0px'
+      });
+
+      revealElements.forEach(el => revealObserver.observe(el));
+
+      // Interactive Industry Filter for Work Experience
+      const filterButtons = document.querySelectorAll('.filter-btn');
+      const expCards = document.querySelectorAll('.exp-card');
+
+      filterButtons.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selectedFilter = btn.getAttribute('data-filter');
+
+          // Update active button styling
+          filterButtons.forEach(b => {
+            b.classList.remove('bg-charcoal', 'text-white', 'shadow-sm');
+            b.classList.add('bg-white', 'text-slatebody', 'border', 'border-gray-200');
+          });
+          btn.classList.remove('bg-white', 'text-slatebody', 'border', 'border-gray-200');
+          btn.classList.add('bg-charcoal', 'text-white', 'shadow-sm');
+
+          // Filter experience cards smoothly
+          expCards.forEach(card => {
+            const category = card.getAttribute('data-category');
+            if (selectedFilter === 'all' || category === selectedFilter) {
+              card.style.display = 'block';
+              setTimeout(() => {
+                card.style.opacity = '1';
+                card.style.transform = 'translateY(0)';
+              }, 20);
+            } else {
+              card.style.opacity = '0';
+              card.style.transform = 'translateY(8px)';
+              setTimeout(() => {
+                card.style.display = 'none';
+              }, 250);
+            }
+          });
+        });
+      });
+
+      // Interactive Skill Category Filter
+      const skillTabBtns = document.querySelectorAll('.skill-tab-btn');
+      const skillGroups = document.querySelectorAll('.skill-group');
+
+      skillTabBtns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          const selectedSkill = btn.getAttribute('data-skill');
+
+          skillTabBtns.forEach(b => {
+            b.classList.remove('bg-navyaccent', 'text-white');
+            b.classList.add('bg-white', 'text-slatebody', 'border', 'border-gray-200');
+          });
+          btn.classList.remove('bg-white', 'text-slatebody', 'border', 'border-gray-200');
+          btn.classList.add('bg-navyaccent', 'text-white');
+
+          skillGroups.forEach(group => {
+            const cat = group.getAttribute('data-skill-cat');
+            if (selectedSkill === 'all' || cat === selectedSkill || cat === 'language') {
+              group.style.display = 'block';
+            } else {
+              group.style.display = 'none';
+            }
+          });
+        });
+      });
+
+      // Copy-to-Clipboard Email with Toast Notification (using execCommand fallback for iframe compatibility)
+      const copyBtn = document.getElementById('copy-email-btn');
+      const toast = document.getElementById('toast-notification');
+      let toastTimeout;
+
+      copyBtn.addEventListener('click', () => {
+        const emailText = 'reky21001@mail.unpad.ac.id';
+        const tempInput = document.createElement('textarea');
+        tempInput.value = emailText;
+        tempInput.setAttribute('readonly', '');
+        tempInput.style.position = 'absolute';
+        tempInput.style.left = '-9999px';
+        document.body.appendChild(tempInput);
+        tempInput.select();
+
+        try {
+          document.execCommand('copy');
+          showToast();
+        } catch (err) {
+          console.error('Gagal menyalin email:', err);
+        } finally {
+          document.body.removeChild(tempInput);
+        }
+      });
+
+      function showToast() {
+        clearTimeout(toastTimeout);
+        toast.classList.remove('translate-y-20', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+
+        toastTimeout = setTimeout(() => {
+          toast.classList.remove('translate-y-0', 'opacity-100');
+          toast.classList.add('translate-y-20', 'opacity-0');
+        }, 3200);
+      }
+    });
+  </script>
+</body>
+</html>
